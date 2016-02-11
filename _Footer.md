@@ -1,1 +1,1 @@
-HistoricalMap plugin for Qgis © Written by Nicolas Karasiak and Antoine Lomellini.
+HistoricalMap plugin help © Written by Nicolas Karasiak and Antoine Lomellini.
