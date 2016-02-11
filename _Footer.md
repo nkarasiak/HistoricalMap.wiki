@@ -1,0 +1,1 @@
+HistoricalMap plugin for Qgis © Written by Nicolas Karasiak and Antoine Lomellini.
