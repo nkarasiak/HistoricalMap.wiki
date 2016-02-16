@@ -12,6 +12,5 @@ All you need to have is :
 Here you will find some tips to understand our different filters (closing and median).
 
 ##[2.Training](https://github.com/lennepkade/HistoricalMap/wiki/Training)
-(not written yet)
+
 ##[3.Classification](https://github.com/lennepkade/HistoricalMap/wiki/Classification)
-(not written yet)
