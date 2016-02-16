@@ -1,3 +1,5 @@
+####<<<<a href="https://github.com/lennepkade/HistoricalMap/wiki/Filtering">Before : Filtering your image</a>
+
 ##What do you need for the training ?
 You just need two things :
 - The **filtered image** got from the previous step
@@ -24,6 +26,4 @@ Split is the amount of parcel used for the training. If you choose 0,5 it means 
 ### Seed
 The seed is used to compare the same parcel each time, so you can put the number you want in it and use it the next time if you want to compare the data.
 
-
-
-
+####>>><a href="https://github.com/lennepkade/HistoricalMap/wiki/Classification">After : Classification</a>
