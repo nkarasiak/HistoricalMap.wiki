@@ -4,7 +4,9 @@
 You just need two things :
 - The **filtered image** got from the previous step
 - The **training shapefile** :
-You need to have a column (by default we call it 'Class') where you put the ID (and not the name) of your classification (1 for forest, 2 for water...). For example, if you have the forest to classify, you can draw some polygons of your forest, some polygons and fields, some of waters...
+You need to have a column (by default we call it 'Class') where you put the ID (and not the name) of your classification (1 for forest, 2 for water...).  
+For example, if you have the forest to classify, you can draw some polygons of your forest, some polygons and fields, some of waters...  
+**:warning: Think to use the same projection as your filtered image.**
 
 
 ## Can you explain what are classifiers, seed, split... ?
